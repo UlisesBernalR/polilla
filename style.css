@@ -1,0 +1,28 @@
+:root{--bg:#0d0c11;--ink:#e8dfcd;--dim:#9c917f;--amber:#f2b54a;--line:#2c2833}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:44rem;padding:1.2rem 1rem 4rem;background:var(--bg);color:var(--ink);font:1.05rem/1.65 Georgia,"Iowan Old Style",serif}
+header{text-align:center;margin:1.5rem 0}
+h1{letter-spacing:.55em;margin:0;padding-left:.55em;color:var(--amber);font-weight:400;text-shadow:0 0 24px #f2b54a66}
+header p{color:var(--dim);font-style:italic;margin:.3rem 0}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-bottom:1.5rem}
+button,input,.dl{font:inherit;color:var(--ink);background:#17151d;border:1px solid var(--line);border-radius:6px;padding:.45rem .8rem}
+button,.dl{cursor:pointer}
+button:hover,.dl:hover{border-color:var(--amber)}
+nav button{min-width:2.6rem}
+nav button[aria-current=true]{background:var(--amber);color:#1a1206}
+h2{color:var(--amber);font-weight:400;margin-bottom:.2rem}
+.ej{color:var(--dim);font:.8rem ui-monospace,monospace;margin:0 0 1.2rem}
+.nota,.far,.aur{border-left:3px solid var(--line);padding-left:.9rem}
+.far{border-color:#8c3b2e}.aur{border-color:var(--amber);font-style:italic}
+.aviso{font-size:.9rem;color:var(--dim)}
+.cifra,pre,code{font-family:ui-monospace,Menlo,monospace}
+.cifra{background:#17151d;padding:1rem;border-radius:6px;overflow-wrap:anywhere;font-size:.95rem}
+figure{margin:1.2rem 0}img{max-width:100%;height:auto;display:block;border-radius:4px}audio{width:100%}
+.dl{display:inline-block;text-decoration:none;margin-top:.5rem;font-size:.9rem}
+form{display:flex;gap:.5rem;margin:2rem 0 .4rem}input{flex:1;min-width:0}
+#msg{min-height:1.6em;color:var(--dim)}
+.hints p{background:#17151d;border-radius:6px;padding:.6rem .9rem}
+.fin{text-align:center;letter-spacing:.5em;color:var(--amber)}
+.link{background:none;border:none;color:var(--dim);font-size:.85rem;text-decoration:underline}
+footer{text-align:center;margin-top:3rem}
+@media (prefers-reduced-motion:no-preference){main{animation:in .5s ease}@keyframes in{from{opacity:0}}}
